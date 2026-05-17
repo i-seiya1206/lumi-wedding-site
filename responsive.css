@@ -1,0 +1,413 @@
+/* ============================================
+   LUMI by GRING - Responsive Stylesheet
+   ============================================ */
+
+/* --- Tablet (max 1024px) --- */
+@media (max-width: 1024px) {
+  :root {
+    --section-padding: 100px;
+    --container-padding: 32px;
+  }
+
+  /* Nav */
+  .nav-links {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  /* Concept */
+  .concept-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .concept-left {
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .concept-right {
+    text-align: center;
+  }
+
+  .concept-accent {
+    text-align: left;
+    display: inline-block;
+  }
+
+  /* Features */
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .gallery-item {
+    width: 260px;
+    height: 340px;
+  }
+
+  @keyframes galleryScroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(calc(-260px * 3 - 48px)); }
+  }
+
+  /* Difference */
+  .difference-layout {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .difference-visual {
+    max-width: 520px;
+    margin: 0 auto;
+  }
+
+  .diff-img-stack {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .diff-img-2 {
+    margin-top: 24px;
+  }
+
+  /* Plan */
+  .plan-cards {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+    margin: 0 auto 60px;
+  }
+
+  .options-grid {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  /* Location */
+  .loc-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .loc-item-large {
+    grid-column: 1 / -1;
+  }
+
+  /* Styling */
+  .styling-layout {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .styling-visual {
+    max-width: 480px;
+    margin: 0 auto;
+  }
+}
+
+/* --- Mobile (max 768px) --- */
+@media (max-width: 768px) {
+  :root {
+    --section-padding: 80px;
+    --container-padding: 20px;
+  }
+
+  body {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  /* Hero */
+  .hero {
+    min-height: 100vh;
+    min-height: 100dvh;
+  }
+
+  .hero-bg-img {
+    object-position: center center;
+  }
+
+  .hero-bg-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(250, 250, 248, 0.2) 0%,
+      rgba(250, 250, 248, 0.4) 30%,
+      rgba(250, 250, 248, 0.65) 55%,
+      rgba(250, 250, 248, 0.92) 100%
+    );
+  }
+
+  .hero-content {
+    padding-top: 60px;
+  }
+
+  .hero-title {
+    font-size: 1.6rem;
+    line-height: 1.8;
+  }
+
+  .hero-logo-img {
+    max-width: 220px;
+  }
+
+  .hero-sub {
+    font-size: 0.82rem;
+  }
+
+  .hero-scroll {
+    bottom: 100px;
+    right: 20px;
+  }
+
+  /* Section */
+  .section-header {
+    margin-bottom: 48px;
+  }
+
+  .section-title-en {
+    font-size: 2rem;
+  }
+
+  .section-title-jp {
+    font-size: 1.2rem;
+    line-height: 1.9;
+  }
+
+  .section-desc {
+    font-size: 0.82rem;
+  }
+
+  /* Concept */
+  .concept-img-wrapper::before {
+    display: none;
+  }
+
+  .concept-text p {
+    font-size: 0.88rem;
+  }
+
+  /* Features */
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .feature-card {
+    padding: 32px 20px;
+    text-align: left;
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    grid-template-rows: auto auto;
+    gap: 0 16px;
+  }
+
+  .feature-num {
+    grid-row: 1 / 3;
+    align-self: center;
+    margin-bottom: 0;
+    font-size: 0.9rem;
+  }
+
+  .feature-title {
+    margin-bottom: 6px;
+  }
+
+  .feature-text {
+    font-size: 0.8rem;
+  }
+
+  .gallery-item {
+    width: 220px;
+    height: 290px;
+  }
+
+  @keyframes galleryScroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(calc(-220px * 3 - 48px)); }
+  }
+
+  /* Difference */
+  .diff-img-stack {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .diff-img-2 {
+    margin-top: 20px;
+  }
+
+  /* Experience */
+  .section-experience {
+    min-height: 70vh;
+    padding: 80px 0;
+  }
+
+  .experience-text p {
+    font-size: 0.88rem;
+  }
+
+  /* Plan */
+  .plan-card {
+    padding: 36px 28px;
+  }
+
+  .plan-amount {
+    font-size: 1.8rem;
+  }
+
+  .monitor-inner {
+    padding: 40px 28px;
+  }
+
+  .monitor-discount span {
+    font-size: 1.4rem;
+    display: block;
+    margin-left: 0;
+    margin-top: 8px;
+  }
+
+  /* Location */
+  .loc-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .loc-item img {
+    aspect-ratio: 3/2;
+  }
+
+  .loc-item-large img {
+    aspect-ratio: 3/2;
+  }
+
+  .loc-overlay {
+    opacity: 1;
+  }
+
+  /* Styling */
+  .styling-float-card {
+    position: relative;
+    bottom: auto;
+    right: auto;
+    margin-top: -16px;
+    margin-left: 16px;
+    margin-right: 16px;
+  }
+
+  /* FAQ */
+  .faq-q-text {
+    font-size: 0.85rem;
+  }
+
+  .faq-answer p {
+    padding-left: 28px;
+    font-size: 0.82rem;
+  }
+
+  /* CTA */
+  .section-cta {
+    min-height: 70vh;
+    padding: 80px 0;
+  }
+
+  .cta-title {
+    font-size: 1.3rem;
+  }
+
+  .cta-text {
+    font-size: 0.85rem;
+  }
+
+  .cta-line-btn {
+    padding: 16px 36px;
+    font-size: 0.85rem;
+  }
+
+  /* Fixed CTA */
+  .fixed-cta {
+    display: block;
+  }
+
+  /* Footer */
+  .footer {
+    padding: 48px 0 100px;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
+
+/* --- Small Mobile (max 480px) --- */
+@media (max-width: 480px) {
+  :root {
+    --section-padding: 64px;
+  }
+
+  .hero-title {
+    font-size: 1.4rem;
+  }
+
+  .hero-logo-img {
+    max-width: 180px;
+  }
+
+  .hero-tag {
+    font-size: 0.7rem;
+  }
+
+  .section-title-en {
+    font-size: 1.7rem;
+  }
+
+  .section-title-jp {
+    font-size: 1.05rem;
+  }
+
+  .plan-name {
+    font-size: 1.2rem;
+  }
+
+  .plan-amount {
+    font-size: 1.6rem;
+  }
+
+  .monitor-title {
+    font-size: 1rem;
+  }
+
+  .cta-line-btn {
+    padding: 14px 28px;
+    font-size: 0.8rem;
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* --- Reduced Motion --- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .hero-bg-img {
+    transform: scale(1) !important;
+  }
+
+  [data-animate] {
+    opacity: 1;
+    transform: none;
+  }
+
+  .gallery-scroll {
+    animation: none;
+  }
+}
