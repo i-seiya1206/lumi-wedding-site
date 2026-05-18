@@ -489,6 +489,15 @@ ul { list-style: none; }
 .movie-copy .section-desc { margin-top: 28px; }
 .movie-card {
   border: 1px solid var(--color-border); background: rgba(255,255,255,0.72); padding: 18px;
+  overflow: hidden;
+}
+.movie-video {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #111;
 }
 .movie-placeholder {
   min-height: 280px; border: 1px solid rgba(44,40,37,0.12);
