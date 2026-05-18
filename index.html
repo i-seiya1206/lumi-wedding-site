@@ -11,12 +11,12 @@
   'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
   })(window,document,'script','dataLayer','GTM-NP7C7KDX');</script>
   <!-- End Google Tag Manager -->
-  <title>LUMI by GRING | 花嫁の美しさを、光の中で残す。</title>
-  <meta name="description" content="LUMI by GRING - 韓国ウェディングの透明感とGRINGの空気感を掛け合わせたフォトウェディングブランド。光と余白で、花嫁の美しさを最大化する。前撮り・フォトウェディングのご相談はLINEから。">
+  <title>LUMI by GRING | 二人らしさを、韓国ウェディングの美しさで残す。</title>
+  <meta name="description" content="LUMI by GRING - 二人らしさを、本格韓国ウェディングの美しさで残すフォトウェディングブランド。写真も、オープニングムービーも、世界観ごと丁寧に整えます。前撮り・フォトウェディングのご相談はLINEから。">
 
   <!-- OGP (Open Graph Protocol) -->
-  <meta property="og:title" content="LUMI by GRING | 花嫁の美しさを、光の中で残す。">
-  <meta property="og:description" content="韓国ウェディングの透明感とGRINGの空気感を掛け合わせたフォトウェディングブランド。ロケーション・スタジオ撮影のご相談はLINEから。">
+  <meta property="og:title" content="LUMI by GRING | 二人らしさを、韓国ウェディングの美しさで残す。">
+  <meta property="og:description" content="二人らしさを、本格韓国ウェディングの美しさで残すフォトウェディングブランド。写真も、オープニングムービーも、世界観ごと丁寧に整えます。">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://lumi-wedding.com/images/hero-stairs.jpg">
   <meta property="og:site_name" content="LUMI by GRING">
@@ -24,8 +24,8 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="LUMI by GRING | 花嫁の美しさを、光の中で残す。">
-  <meta name="twitter:description" content="韓国ウェディングの透明感とGRINGの空気感を掛け合わせたフォトウェディングブランド。">
+  <meta name="twitter:title" content="LUMI by GRING | 二人らしさを、韓国ウェディングの美しさで残す。">
+  <meta name="twitter:description" content="二人らしさを、本格韓国ウェディングの美しさで残すフォトウェディングブランド。">
   <meta name="twitter:image" content="https://lumi-wedding.com/images/hero-stairs.jpg">
 
   <!-- Favicon -->
@@ -480,6 +480,30 @@ ul { list-style: none; }
   line-height: 2.2; color: rgba(255,255,255,0.8); margin-bottom: 24px; letter-spacing: 0.08em;
 }
 
+/* --- Movie --- */
+.section-movie { background: var(--color-bg-warm); }
+.movie-layout {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(360px, 0.8fr);
+  gap: 64px; align-items: center;
+}
+.movie-copy .section-desc { margin-top: 28px; }
+.movie-card {
+  border: 1px solid var(--color-border); background: rgba(255,255,255,0.72); padding: 18px;
+}
+.movie-placeholder {
+  min-height: 280px; border: 1px solid rgba(44,40,37,0.12);
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  text-align: center; padding: 32px; color: var(--color-white);
+  background:
+    linear-gradient(rgba(44,40,37,0.18), rgba(44,40,37,0.18)),
+    url('images/experience-meadow.jpg') center/cover no-repeat;
+}
+.movie-kicker { font-size: 0.72rem; letter-spacing: 0.28em; margin-bottom: 14px; }
+.movie-placeholder strong {
+  font-family: var(--font-en); font-size: 2rem; font-weight: 400; letter-spacing: 0.08em;
+}
+.movie-placeholder p { margin-top: 12px; font-size: 0.9rem; }
+
 /* --- Plan --- */
 .section-plan { background: var(--color-bg-warm); }
 .plan-cards {
@@ -833,6 +857,7 @@ ul { list-style: none; }
   .difference-visual { max-width: 520px; margin: 0 auto; }
   .diff-img-stack { grid-template-columns: 1fr 1fr; gap: 12px; }
   .diff-img-2 { margin-top: 24px; }
+  .movie-layout { grid-template-columns: 1fr; gap: 36px; }
   .plan-cards { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto 60px; }
   .options-grid { grid-template-columns: repeat(2, 1fr); max-width: 500px; margin: 0 auto; }
   .loc-grid { grid-template-columns: 1fr 1fr; }
@@ -884,6 +909,8 @@ ul { list-style: none; }
   .diff-img-2 { margin-top: 20px; }
   .section-experience { min-height: 70vh; padding: 80px 0; }
   .experience-text p { font-size: 0.88rem; }
+  .movie-placeholder { min-height: 220px; }
+  .movie-placeholder strong { font-size: 1.5rem; }
   .plan-card { padding: 36px 28px; }
   .plan-price-discounted .plan-amount { font-size: 2.2rem; }
   .plan-price-original .plan-amount { font-size: 1.1rem; }
@@ -1004,12 +1031,12 @@ ul { list-style: none; }
         <div class="hero-text" data-animate="fade-up">
           <img src="images/logo-script.png" alt="LUMI by GRING" class="hero-logo-img">
           <h1 class="hero-title">
-            <span>花嫁の美しさを、</span>
-            <span>光の中で残す。</span>
+            <span>二人らしさを、</span>
+            <span>韓国ウェディングの美しさで残す。</span>
           </h1>
           <p class="hero-sub">
-            つくり込まない。<br>
-            でも、確実に美しい。
+            【二人らしさ】×【本格韓国 wedding】<br>
+            写真も、ムービーも、世界観ごと美しく。
           </p>
         </div>
       </div>
@@ -1030,21 +1057,21 @@ ul { list-style: none; }
           </div>
           <div class="concept-right" data-animate="fade-left">
             <span class="section-label">Concept</span>
-            <h2 class="section-title-en">The Beauty<br>in Light</h2>
+            <h2 class="section-title-en">Your Story,<br>Korean Beauty</h2>
             <div class="concept-text">
               <p>
-                派手な演出ではなく、<br>
-                整えられた光と、余白。
+                大切にしたいのは、<br>
+                ただ韓国風に見せることではなく、
               </p>
               <p>
-                その中でふと生まれる表情が、<br>
-                いちばん美しい。
+                おふたりらしさが、<br>
+                いちばん美しく見えること。
               </p>
               <p class="concept-accent">
                 LUMIは、<br>
-                韓国ウェディングの<strong>透明感</strong>と<br>
-                GRINGの<strong>空気感</strong>を<br>
-                掛け合わせたブランドです。
+                本格韓国ウェディングの<strong>洗練</strong>と<br>
+                GRINGらしい<strong>自然体</strong>を掛け合わせ、<br>
+                写真もムービーも世界観から整えるブランドです。
               </p>
             </div>
           </div>
@@ -1057,28 +1084,28 @@ ul { list-style: none; }
       <div class="container">
         <div class="section-header" data-animate="fade-up">
           <span class="section-label">Features</span>
-          <h2 class="section-title-jp">美しさは、偶然ではなく<br>設計できる。</h2>
+          <h2 class="section-title-jp">らしさまで、美しく残すために。</h2>
         </div>
         <div class="features-grid">
           <div class="feature-card" data-animate="fade-up" data-delay="0">
             <div class="feature-num">01</div>
-            <h3 class="feature-title">光の設計</h3>
-            <p class="feature-text">光の入り方、角度、強さ。<br>すべてを計算し、花嫁が最も美しく見える瞬間を設計する。</p>
+            <h3 class="feature-title">本格韓国テイスト</h3>
+            <p class="feature-text">光、構図、色味まで。<br>韓国ウェディングらしい洗練を、表面的ではなく丁寧に再現する。</p>
           </div>
           <div class="feature-card" data-animate="fade-up" data-delay="100">
             <div class="feature-num">02</div>
-            <h3 class="feature-title">余白の美学</h3>
-            <p class="feature-text">詰め込まない。<br>余白があるから、そこに空気と物語が生まれる。</p>
+            <h3 class="feature-title">二人らしさの演出</h3>
+            <p class="feature-text">決まりきった型ではなく、<br>表情や距離感まで含めて、おふたりに合う見せ方を整える。</p>
           </div>
           <div class="feature-card" data-animate="fade-up" data-delay="200">
             <div class="feature-num">03</div>
-            <h3 class="feature-title">自然体のディレクション</h3>
-            <p class="feature-text">立ち方、視線、距離感。<br>丁寧に整えることで、自然なのに洗練された一枚が生まれる。</p>
+            <h3 class="feature-title">写真とムービーの統一感</h3>
+            <p class="feature-text">写真だけで終わらせず、<br>オープニングムービーまで同じ世界観で仕上げる。</p>
           </div>
           <div class="feature-card" data-animate="fade-up" data-delay="300">
             <div class="feature-num">04</div>
-            <h3 class="feature-title">心地よい時間</h3>
-            <p class="feature-text">撮影そのものが、無理のない<br>心地よい体験であること。それがLUMIの約束。</p>
+            <h3 class="feature-title">自然体のディレクション</h3>
+            <p class="feature-text">緊張をほどきながら、<br>自然なのに洗練された一枚へ導く。</p>
           </div>
         </div>
       </div>
@@ -1119,19 +1146,19 @@ ul { list-style: none; }
         <div class="difference-layout">
           <div class="difference-text" data-animate="fade-up">
             <span class="section-label">Difference</span>
-            <h2 class="section-title-jp">"韓国っぽい"だけでは<br>終わらない。</h2>
+            <h2 class="section-title-jp">"韓国っぽい"ではなく、<br>おふたりに似合う韓国ウェディングへ。</h2>
             <div class="difference-points">
               <div class="diff-point">
                 <span class="diff-line"></span>
-                <p>スタジオだけではなく、<br>ロケーションでも成立する世界観。</p>
+                <p>テンプレートではなく、<br>おふたりに合わせて世界観を設計。</p>
               </div>
               <div class="diff-point">
                 <span class="diff-line"></span>
-                <p>テンプレートではなく、<br>その人に合わせたディレクション。</p>
+                <p>写真だけでなく、<br>オープニングムービーまで統一感ある仕上がり。</p>
               </div>
               <div class="diff-point">
                 <span class="diff-line"></span>
-                <p>GRINGの撮影力があるからこそできる、<br>自然体と美しさの両立。</p>
+                <p>GRINGの撮影力があるからこそできる、<br>自然体と本格感の両立。</p>
               </div>
             </div>
           </div>
@@ -1168,6 +1195,30 @@ ul { list-style: none; }
             <p>緊張しなくていい。<br>無理に笑わなくていい。</p>
             <p>会話をしながら、<br>少しずつ整えていく。</p>
             <p>気づいた時には、<br>自然な笑顔が残っている。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑥ Movie -->
+    <section id="movie" class="section section-movie">
+      <div class="container">
+        <div class="movie-layout">
+          <div class="movie-copy" data-animate="fade-up">
+            <span class="section-label">Opening Movie</span>
+            <h2 class="section-title-jp">写真だけでなく、<br>オープニングムービーまで美しく。</h2>
+            <p class="section-desc">
+              撮影した世界観をそのまま映像へ。<br>
+              前撮り写真とムービーに統一感があるから、<br>
+              結婚式当日のオープニングまで一つの作品として仕上がります。
+            </p>
+          </div>
+          <div class="movie-card" data-animate="fade-left">
+            <div class="movie-placeholder">
+              <span class="movie-kicker">COMING SOON</span>
+              <strong>Opening Movie Sample</strong>
+              <p>ここに完成ムービーを差し込みます。</p>
+            </div>
           </div>
         </div>
       </div>
@@ -1473,7 +1524,7 @@ ul { list-style: none; }
       <div class="footer-inner">
         <div class="footer-brand">
           <img src="images/logo-text.png" alt="LUMI by GRING" class="footer-logo-img">
-          <p class="footer-tagline">花嫁の美しさを、光の中で残す。</p>
+          <p class="footer-tagline">二人らしさを、韓国ウェディングの美しさで残す。</p>
         </div>
         <div class="footer-links">
           <a href="https://gring-wedding.com/" target="_blank" rel="noopener noreferrer">GRING 公式サイト</a>
